@@ -6,7 +6,7 @@ Welcome to the Aurora AI wiki! This is the official documentation for the Aurora
 
 Aurora AI represents a revolutionary approach to artificial intelligence, incorporating advanced modules for consciousness, creativity, learning, and ethical decision-making. The system is built on a foundation of neural networks, transformer architectures, and novel cognitive frameworks.
 
-## 📚 Documentation
+## Documentation
 
 ### Core AI Modules
 - [AI Framework](AI-framework) - Core architecture and system design
