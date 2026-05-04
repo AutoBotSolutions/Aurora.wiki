@@ -2,7 +2,7 @@
 
 Welcome to the Aurora AI wiki! This is the official documentation for the Aurora AI project, a cutting-edge artificial intelligence system designed for advanced cognitive processing and dimensional integration.
 
-## 🌟 Overview
+## Overview
 
 Aurora AI represents a revolutionary approach to artificial intelligence, incorporating advanced modules for consciousness, creativity, learning, and ethical decision-making. The system is built on a foundation of neural networks, transformer architectures, and novel cognitive frameworks.
 
