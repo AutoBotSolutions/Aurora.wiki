@@ -50,11 +50,11 @@ Aurora AI represents a revolutionary approach to artificial intelligence, incorp
 - [Backup Manager](Backup-Manager) - System backup and recovery
 - [Checkpoint Manager](Checkpoint-Manager) - State management
 
-## 🚀 Getting Started
+## Getting Started
 
 To get started with Aurora AI, visit the [GitHub Repository](https://github.com/AutoBotSolutions/Aurora) and follow the installation instructions in the README.
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions to the Aurora AI project! Please refer to our contribution guidelines for more information on how to contribute.
 
